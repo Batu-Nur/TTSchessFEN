@@ -9,8 +9,8 @@ function onLoad()
             v.destruct()
         end
     end
-
-    board = getObjectFromGUID("55dcd7") 
+    board_GUID = "55dcd7" --change to your own chessboard guid when using
+    board = getObjectFromGUID(board_GUID) 
     zones = spawnScriptZones(board)
     
     Wait.time(function() getFEN(zones) end,4,-1)
