@@ -1,1 +1,1 @@
-This is the orignal copy of TTS_FEN_script.lua script, used in TableTop Simulator used during creation of test data and its labels (FEN notation)
+This is the orignal copy of TTS_FEN_script.lua script used in https://github.com/Jontetk/DegreeProject. This script is used in TableTop Simulator during creation of test data and its labels (FEN notation)
